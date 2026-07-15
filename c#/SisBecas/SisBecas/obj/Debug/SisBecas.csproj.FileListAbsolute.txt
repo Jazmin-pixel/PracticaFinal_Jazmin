@@ -1,0 +1,10 @@
+C:\Users\aliss\Desktop\Docentes\Prof.Javi\PracticaFinal\c#\SisBecas\SisBecas\bin\Debug\SisBecas.exe.config
+C:\Users\aliss\Desktop\Docentes\Prof.Javi\PracticaFinal\c#\SisBecas\SisBecas\bin\Debug\SisBecas.exe
+C:\Users\aliss\Desktop\Docentes\Prof.Javi\PracticaFinal\c#\SisBecas\SisBecas\bin\Debug\SisBecas.pdb
+C:\Users\aliss\Desktop\Docentes\Prof.Javi\PracticaFinal\c#\SisBecas\SisBecas\obj\Debug\SisBecas.csproj.AssemblyReference.cache
+C:\Users\aliss\Desktop\Docentes\Prof.Javi\PracticaFinal\c#\SisBecas\SisBecas\obj\Debug\SisBecas.Form1.resources
+C:\Users\aliss\Desktop\Docentes\Prof.Javi\PracticaFinal\c#\SisBecas\SisBecas\obj\Debug\SisBecas.Properties.Resources.resources
+C:\Users\aliss\Desktop\Docentes\Prof.Javi\PracticaFinal\c#\SisBecas\SisBecas\obj\Debug\SisBecas.csproj.GenerateResource.cache
+C:\Users\aliss\Desktop\Docentes\Prof.Javi\PracticaFinal\c#\SisBecas\SisBecas\obj\Debug\SisBecas.csproj.CoreCompileInputs.cache
+C:\Users\aliss\Desktop\Docentes\Prof.Javi\PracticaFinal\c#\SisBecas\SisBecas\obj\Debug\SisBecas.exe
+C:\Users\aliss\Desktop\Docentes\Prof.Javi\PracticaFinal\c#\SisBecas\SisBecas\obj\Debug\SisBecas.pdb
